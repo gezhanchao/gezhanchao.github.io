@@ -184,17 +184,58 @@ function renderServices(t){
   document.getElementById('cnt').textContent=live+' / '+SERVICES.length+' 在线';
 }
 
+var SOURCES = [
+  'https://gezhanchao.github.io/targets.json',
+  'https://raw.githubusercontent.com/gezhanchao/gezhanchao.github.io/main/targets.json'
+];
+
+function fetchOne(u){
+  var joiner = u.indexOf('?') >= 0 ? '&' : '?';
+  return fetch(u + joiner + 't=' + Date.now(), {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .catch(function(){ return null; });
+}
+
+// 卡片域名可能刚过期：探一下，不通就换另一份副本里的地址
+function probe(url){
+  return new Promise(function(resolve){
+    var done = false;
+    var t = setTimeout(function(){ if(!done){ done = true; resolve(false); } }, 4000);
+    fetch(url + (url.indexOf('?')>=0?'&':'?') + '_p=' + Date.now(),
+          {mode:'no-cors', cache:'no-store'})
+      .then(function(){ if(!done){ done = true; clearTimeout(t); resolve(true); } })
+      .catch(function(){ if(!done){ done = true; clearTimeout(t); resolve(false); } });
+  });
+}
+
 function loadTargets(){
-  var url='targets.json?t='+Date.now();
-  fetch(url,{cache:'no-store'}).then(function(r){
-    if(!r.ok) throw new Error('http '+r.status);
-    return r.json();
-  }).then(function(t){
-    renderServices(t||{});
-    document.getElementById('stamp').textContent='已更新 '+new Date().toLocaleTimeString('zh-CN',{hour12:false});
-  }).catch(function(){
-    renderServices({});
-    document.getElementById('stamp').textContent='读取失败，稍后重试';
+  Promise.all(SOURCES.map(fetchOne)).then(function(list){
+    var valid = list.filter(function(j){ return j && j.files; });
+    if(!valid.length){
+      renderServices({});
+      document.getElementById('stamp').textContent='读取失败，稍后重试';
+      return;
+    }
+    // 取 ts 最大的那份（Pages CDN 会缓存旧副本）
+    valid.sort(function(a,b){ return (b.ts||0) - (a.ts||0); });
+    var best = valid[0];
+    var ts = best.ts ? new Date(best.ts*1000) : new Date();
+    renderServices(best);
+    document.getElementById('stamp').textContent =
+      '已更新 ' + ts.toLocaleTimeString('zh-CN',{hour12:false}) +
+      (valid.length > 1 ? ' · 取最新副本' : '');
+
+    // 后台探活：门户不通就切到另一份副本
+    probe(best.files.replace(/\/+$/,'') + '/').then(function(ok){
+      if(ok) return;
+      for(var i=1;i<valid.length;i++){
+        if(valid[i].files && valid[i].files !== best.files){
+          renderServices(valid[i]);
+          document.getElementById('stamp').textContent = '已切换到备用副本';
+          break;
+        }
+      }
+    });
   });
 }
 
@@ -222,7 +263,7 @@ document.getElementById('btn').addEventListener('click',function(){
 
 document.addEventListener('visibilitychange',function(){ if(!document.hidden) loadTargets(); });
 window.addEventListener('focus',function(){ loadTargets(); });
-setInterval(loadTargets,45000);
+setInterval(loadTargets,30000);
 
 loadTargets();
 loadApks();
