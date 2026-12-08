@@ -239,6 +239,24 @@ function loadTargets(){
         }
       }
     });
+
+    // 每张卡片单独探活：CDN 还没刷新的旧域名标成「待更新」，避免点了打不开
+    SERVICES.forEach(function(s){
+      var u = best[s.key];
+      if(!u) return;
+      probe(u.replace(/\/+$/,'') + (s.path || '/')).then(function(ok){
+        if(ok) return;
+        var h = host(u);
+        Array.prototype.forEach.call(document.querySelectorAll('#svc .svc'), function(a){
+          var t = a.querySelector('.host');
+          if(t && t.textContent.indexOf(h) >= 0){
+            a.classList.add('off');
+            var go = a.querySelector('.go');
+            if(go) go.textContent = '待更新';
+          }
+        });
+      });
+    });
   });
 }
 
