@@ -138,6 +138,7 @@ footer{text-align:center;font-size:11px;color:var(--ink3);margin-top:26px;line-h
   <section>
     <div class="note-card">
       <b>连不上时</b> · 先连 Tailscale，再访问 <code>http://100.65.16.109:8899</code><br>
+      <b>青龙面板</b> · Tailscale 内直连 <code>http://100.65.16.109:5700</code>，公网地址自动同步<br>
       <b>说明</b> · 公网入口随隧道变化，本页每 45 秒自动同步一次最新地址
     </div>
   </section>
@@ -151,6 +152,7 @@ var SERVICES = [
   { key:'files', icon:'🗂️', name:'文件浏览',   desc:'下载 / 上传 / 搜索', path:'/files/' },
   { key:'files', icon:'🌐', name:'noVNC 桌面', desc:'浏览器直接进桌面',
     path:'/vnc/vnc.html?autoconnect=1&resize=scale&path=vnc/websockify' },
+  { key:'ql',    icon:'🎯', name:'青龙面板',   desc:'定时任务 · 星播客抽奖', path:'/' },
   { key:'dsh',   icon:'⚙️', name:'DSH 控制台', desc:'需要登录认证' },
   { key:'gw',    icon:'🔗', name:'网关',       desc:'转发服务' }
 ];
