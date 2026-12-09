@@ -1,0 +1,52 @@
+name: argus
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: '抓包文件（仓库内路径）'
+        required: false
+        default: 'captures/argus/latest.json'
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: replay with captured headers
+        env:
+          SRC: ${{ inputs.source }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, gzip, io
+          src = os.environ.get('SRC') or 'captures/argus/latest.json'
+          d = json.load(open(src, encoding='utf-8'))
+          url = d['request']['url']
+          hdrs = {k: (v if isinstance(v, str) else ', '.join(v)) for k, v in d['request']['headers'].items()}
+          hdrs.pop('Host', None); hdrs.pop('Content-Length', None); hdrs.pop('Connection', None)
+          req = urllib.request.Request(url, headers=hdrs)
+          out = ['source=%s' % src, 'url=%s' % url,
+                 'captured_at=%s' % d.get('captured_at'),
+                 'sign_age_at_capture=%ss' % d.get('sign_age_seconds'),
+                 'time=%s' % time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())]
+          try:
+              with urllib.request.urlopen(req, timeout=25) as r:
+                  raw = r.read()
+                  if r.headers.get('Content-Encoding') == 'gzip' or raw[:2] == b'\x1f\x8b':
+                      try: raw = gzip.decompress(raw)
+                      except OSError: pass
+                  out.append('http=%s size=%s' % (r.status, len(raw)))
+                  body = raw.decode('utf-8', 'replace')
+          except Exception as e:
+              out.append('error=%r' % e); body = ''
+          out.append('---- body (first 2000) ----'); out.append(body[:2000])
+          open('argus-result.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+          print('\n'.join(out)[:3000])
+          PY
+      - name: publish
+        run: |
+          git config user.name "argus-bot"
+          git config user.email "argus@local"
+          git add argus-result.txt
+          git commit -m "argus replay $(date -u +%H:%M:%S)" || true
+          git push || true
