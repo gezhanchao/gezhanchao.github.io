@@ -1,0 +1,10 @@
+[
+  {
+    "captured_at": "2026-12-09T09:28:34+0800",
+    "post_id": "1230826305114472448",
+    "circle_id": "14857092804752032",
+    "status": 200,
+    "url": "https://druidv6.if.qidian.com/argus/api/v1/circle/getpostdetail?circleId=14857092804752032&postId=1230826305114472448&pg=1&pz=20&sort=0",
+    "file": "captures/argus/history/1230826305114472448_1796779714005.json"
+  }
+]
