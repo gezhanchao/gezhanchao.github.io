@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>argus 抓包</title>
+<style>
+body{margin:0;padding:16px;font:14px/1.6 -apple-system,"PingFang SC",sans-serif;background:#f6f7fb;color:#1a1d26}
+.card{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 2px #1a1d2610,0 6px 18px #1a1d2610}
+h1{font-size:16px;margin:0 0 10px}code{font-family:ui-monospace,monospace;font-size:12px;word-break:break-all}
+.k{color:#5b6373}pre{background:#0f1117;color:#e6e8ef;padding:10px;border-radius:10px;overflow:auto;font-size:12px}
+a{color:#3b6ef5;text-decoration:none}
+</style></head><body>
+<h1>argus 抓包（自动上传）</h1>
+<div class="card" id="meta">loading…</div>
+<div class="card"><div class="k">响应 JSON</div><pre id="body"></pre></div>
+<script>
+fetch('latest.json?_='+Date.now()).then(r=>r.json()).then(d=>{
+  const q=Object.entries(d.request.query||{}).map(([k,v])=>k+'='+v).join('&');
+  document.getElementById('meta').innerHTML=
+    '<div class="k">抓包时间</div><code>'+d.captured_at+'</code>'+
+    '<div class="k">接口</div><code>'+d.request.path+'</code>'+
+    '<div class="k">参数</div><code>'+q+'</code>'+
+    '<div class="k">状态</div><code>'+d.response.status+' · '+d.response.size+' B</code>'+
+    '<div class="k">签名 age</div><code>'+(d.sign_age_seconds??'-')+' s</code>'+
+    '<div class="k">文件</div><code><a href="history/">history</a> · <a href="headers.txt">headers.txt</a></code>';
+  document.getElementById('body').textContent=JSON.stringify(d.response.json||d.response.text,null,2).slice(0,20000);
+}).catch(e=>{document.getElementById('meta').textContent='暂无数据：'+e});
+</script></body></html>
