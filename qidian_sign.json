@@ -1,13 +1,13 @@
 {
  "_comment": "起点 App 实时签名（KsuFrida gadget 自动抓取）",
  "signature": {
-  "tstamp": "1796818315279",
-  "cecelia": "2_e4d6b82c7626617ab9bb27511c2557a8b3f953fcd9580403b1dd05d6a15484c2aa80",
-  "borgus": "e304bfb6f3d7fc2735d8b0d6fb5c5b51",
-  "ibex": "xoT-tdIXZlmhaR1gWdVN64uTKr70SKb8ZYTRuG8buZXBrb_IN1ve2DHq2i7Pcj21BRRSi8x_62MCeU8PHd4q1OqkBOR6FTL4iAogTqbXJKO5pFCbaCAPoLhxr5X25avZPnkofJb7xkEGRfQWsytKQHxKYPCdERaIBiuJxdTxI37b4m0zgRxGisqhPnIwbDtOeqMwcgdLnhfsjIL7Qc-W36-v3RNEHFWZRUB-RmzIinQBkq9-ixX3zb52xQfqOeNPCeUprXIN1eaR9vI-m7CSewSoM7PZ_nngWihDjnqI8V0jMAER5FywILwqgTbF7B6ggJVlWos63J6PkofJxRO7fNWID6ctW9VVPx49VvT5lpND2I0zWhPECvye0oH1aofyBZSmYVLaCYwcMmw1uXRIFwtUgnV7Mdm82MewBC3JHwPH3h6T4Z9iVWQ3ODdmZTE1MTgzN2Y5MjFmODVjNWIwOWE2YTFkMzNk",
-  "QDSign": "R7TCs6Tou2X3eNMuQdpnuipSeEmchHAiWex7ynFeYDnVDTiwE8P6F9jBUs2n dN9lOtIW0NIrz6W8YnXZ1+kmzqBqJ1yKbQUOMceDytLArvb2e8t+yEInfAMd 7hbSqOItqcI50eCUWDTgi+TZP5y5iuE06YJtXcb5KHXYFulElsN2ii7hqYNG wjfgO2cJJ1dXupEG6GElAfU=",
-  "captured_at": "2026-12-09 20:12:23",
+  "tstamp": "1796818534535",
+  "cecelia": "2_ab69db10b672d1048e794eec41a5ee9fda5c2c128c63d4bfd482eea9379ba91ca8ed",
+  "borgus": "cddb477b2f1f3e23db93a6547923a3d5",
+  "ibex": "P8TL6tyw4fHVsVw2QaTh_VKa-XfZUwLN__7g3d_dCwwbUW7bqeYEewZiNdurdU9k9Z4pH8IFCxSfFVwjAODnwLse_3GjGfvgmj1dguror3W7ThXIVo4EnyfbrzTGZrks1VtAFpm0RIqKuZ_60KChtWXxhknm0iubPIQHDQmA74e9aH8jQ-MGPlNH2wYrfYvRRG6TpeIRiL3bgM-zy4cPt6dEdICdYl2VpF3TYdJSmO1-xHuo4evecBdtNnO_TgZunRod0fICP_DnoyRDjT-4ez5cbOupE4IF5xPcHhAmpTbhkPNMqUNC87sZSLOhu9AGARMwz6tV2LgDKl8DEEeXqYvjvAH1LsVHSDRO0W183y5XVn2ldnoXI6Ch0GxaQMd5SdnD2VGhlT6A0GkT-J0EkjlUpLOQQ-SkQ3nUzDWKYFqJ6rq1KIY74mFjMmI3MjM0YThmMzY4MTNmMTllYTQ2ZTc0ZTFlMmNh",
+  "QDSign": "R7TCs6Tou2X3eNMuQdpnuu4FGabUEJqhpguM8KxkYTwUA5ZUaksQ5x4lxud+ uB3tIDswe9KEh934so+CykJ14TJSXNTjehtiU+WreuwHGB2j1QM/yJEWuJzm xJ2ABLlb3CAQ423styPZe7HeYN76ywC4sdBuJ1Ucuq2rQAOrrMqeaH0PBKAY 4vnbosRQgFg/p3atVdgdcpg=",
+  "captured_at": "2026-12-09 20:16:03",
   "source": "ksufrida + deeplink"
  },
- "published_at": "2026-12-09 20:12:23"
+ "published_at": "2026-12-09 20:16:03"
 }
