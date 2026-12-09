@@ -42,7 +42,17 @@
     "ibex": "mqEVG0_jnRLlnMZ3cEMY8gz4P_fAxG-Aub0Y9zdh0ACVHT6t1lRCU8PO9jzwQ_b850YEagvvwQSOxprLcKkxxJKw-tIa_sbLCxTkKJ85OjuQ45pErpPuYA8-V_9uu1CEUNjc3hHijJzzjl7C-T-TaKfAyCcv3LM_Ez573HYwRdiqamnm_d9BbERaniW7JVSIYyve43lNQCzx_HgxwhRh3hZVP4YAlVXjLLyAZV1T0bFlAoiwxBgPTW_vYZMGlixilTOgwJO08JtNKwo6LO-nVJdPusQNw0RNz9vW9d3rJJWX7Q3S3HdZomv_krU3i-LwKpy6ioIddkt95nhwr46dym0YnQ5Dqv8MsEUSzgfu8zGTPBsHVkCOw3IfRGCF_KTRAsyw-mnCyHxrjeIr_5D-qaVQAIJg4U9wIoGz1cS4THsSUBwRTKBHm8zSuVcno_BO5DU-IBODzz11MtOCDeC9rqvct_PLFYkZNGExZTNhNjBlZDk1ZWNlNWNmMTBmZWFkNGY2OWQxYjE=",
     "QDSign": "R7TCs6Tou2X3eNMuQdpnuuTsXF0pN/7nCE71qvmyZtEV4L9ibVq8gaDH/wlX b6K2K+PELrZIs+vyBGzmc2cwfmWT5jXVfbF02CiI2n+GolQihvnPKiOgWnRF jniQrxWhl5MYvayX7G0g/q76U+tTVARoEZPZyYyLXlh10XbWzImAeb5o5My7 dBqowNu+SCUoZSjQmAzNH0w="
   },
-  "sign_age_seconds": 1871,
+  "sign_age_seconds": 2713,
+  "sign_meta": {
+    "tstamp_ms": 1796779714813,
+    "captured_epoch": 1796779714005,
+    "age_s": 2713,
+    "ttl_s": 300,
+    "usable_for_s": 0,
+    "expired": true,
+    "kind": "ruishu(QDSign/tstamp/cecelia/borgus/ibex)",
+    "note": "瑞数签名按请求+时间生成，过期后无法复用，只能让 App 重新发一次请求"
+  },
   "cookie": {
     "ywguid": "800000244885",
     "appId": "12",
@@ -2824,5 +2834,8 @@
     },
     "text": null
   },
-  "sha1": "c65b29bf122e0809133e167d91a6c502d739dafe"
+  "sha1": "c65b29bf122e0809133e167d91a6c502d739dafe",
+  "replay": {
+    "skipped": "sign_age=2713s"
+  }
 }

@@ -19,8 +19,8 @@ fetch('latest.json?_='+Date.now()).then(r=>r.json()).then(d=>{
     '<div class="k">接口</div><code>'+d.request.path+'</code>'+
     '<div class="k">参数</div><code>'+q+'</code>'+
     '<div class="k">状态</div><code>'+d.response.status+' · '+d.response.size+' B</code>'+
-    '<div class="k">签名 age</div><code>'+(d.sign_age_seconds??'-')+' s</code>'+
-    '<div class="k">文件</div><code><a href="history/">history</a> · <a href="headers.txt">headers.txt</a></code>';
+    '<div class="k">瑞数签名</div><code>'+(d.sign_meta?(d.sign_meta.expired?('已过期 · 抓包后 '+(d.sign_age_seconds??'-')+' s'):('还能用 '+d.sign_meta.usable_for_s+' s / TTL '+d.sign_meta.ttl_s+' s')):'—')+'</code>'+
+    '<div class="k">文件</div><code><a href="history/">history</a> · <a href="headers.txt">headers.txt</a> · <a href="signs.json">signs.json</a></code>';
   document.getElementById('body').textContent=JSON.stringify(d.response.json||d.response.text,null,2).slice(0,20000);
 }).catch(e=>{document.getElementById('meta').textContent='暂无数据：'+e});
 </script></body></html>
