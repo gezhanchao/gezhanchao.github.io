@@ -1,0 +1,13 @@
+{
+ "_comment": "起点 App 实时签名（KsuFrida gadget 自动抓取）",
+ "signature": {
+  "tstamp": "1796817721556",
+  "cecelia": "2_4070026ada98a5aad31b47cbaa4f9403957f3245e9d7edef94019ed4c8ba7734f5d9",
+  "borgus": "118c7ae8d20f15eb04f3dc3516dbe481",
+  "ibex": "v6OkBWVSq_caUIYwlPBsIfAC3PC9HzVK3zmtDK-mqvuiSC0SSWvMnpteMXHmefw8zU39s4vOZJG9FowPMHA8RnSnUHsHc1nAVr184lhlqWwuNPtfkxGeR3PsCIQG_k2wzjCj3x9BQB7Q-CX3aoxFT_sW6XEJaJHqqM1maYr9mNI9kGIoxf7q2ps7euPaG-4z6BUZqPjFtstC76-iUgTzMR-52cFxZSQHEjfnoeWxi9s3LpkD4Q7KZQm9iUoaSK7kBM06OVKbOjHaGSc_B2oISzjftGEiDpJcaeJ6Ykk4i3KNazbMelVmvvJWd8FNADrtFLDQ9PFZ2J8ujodUa8tknj7uz44DqKqrjFo0bkE_SDbzwG8geiMdYb_Ba7ltI1AnoPJNQgy-JkgeQSk_ZpMubnq7vJLYEKZwUswl3QOT0dhEmIzYvR4PCDU5NTRkN2RhZWIzNzFmOTBmZWRjZTgzZDMzMzdkNTQ1",
+  "QDSign": "R7TCs6Tou2X3eNMuQdpnupciH3h7Fi/GL8pQvIj3bLOVxMkykeE5v/TM+6Dk FMnXubwvwD0PSRh5l3gpKyyJbDNSWXZ7oKcjA3xUno2tG4AcQlPfXwvRXiek 0aXYhkBQnVUCS5+vc3cG8ZutxM+IgdOW1OucwaICBiSd8MMwlM42KQPPbVkk mYNvxixVZXVSbLpV/xCkiVc=",
+  "captured_at": "2026-12-09 20:02:10",
+  "source": "ksufrida + deeplink"
+ },
+ "published_at": "2026-12-09 20:06:40"
+}
