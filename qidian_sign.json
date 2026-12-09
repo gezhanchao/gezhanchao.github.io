@@ -1,13 +1,13 @@
 {
  "_comment": "起点 App 实时签名（KsuFrida gadget 自动抓取）",
  "signature": {
-  "tstamp": "1796818534535",
-  "cecelia": "2_ab69db10b672d1048e794eec41a5ee9fda5c2c128c63d4bfd482eea9379ba91ca8ed",
-  "borgus": "cddb477b2f1f3e23db93a6547923a3d5",
-  "ibex": "P8TL6tyw4fHVsVw2QaTh_VKa-XfZUwLN__7g3d_dCwwbUW7bqeYEewZiNdurdU9k9Z4pH8IFCxSfFVwjAODnwLse_3GjGfvgmj1dguror3W7ThXIVo4EnyfbrzTGZrks1VtAFpm0RIqKuZ_60KChtWXxhknm0iubPIQHDQmA74e9aH8jQ-MGPlNH2wYrfYvRRG6TpeIRiL3bgM-zy4cPt6dEdICdYl2VpF3TYdJSmO1-xHuo4evecBdtNnO_TgZunRod0fICP_DnoyRDjT-4ez5cbOupE4IF5xPcHhAmpTbhkPNMqUNC87sZSLOhu9AGARMwz6tV2LgDKl8DEEeXqYvjvAH1LsVHSDRO0W183y5XVn2ldnoXI6Ch0GxaQMd5SdnD2VGhlT6A0GkT-J0EkjlUpLOQQ-SkQ3nUzDWKYFqJ6rq1KIY74mFjMmI3MjM0YThmMzY4MTNmMTllYTQ2ZTc0ZTFlMmNh",
-  "QDSign": "R7TCs6Tou2X3eNMuQdpnuu4FGabUEJqhpguM8KxkYTwUA5ZUaksQ5x4lxud+ uB3tIDswe9KEh934so+CykJ14TJSXNTjehtiU+WreuwHGB2j1QM/yJEWuJzm xJ2ABLlb3CAQ423styPZe7HeYN76ywC4sdBuJ1Ucuq2rQAOrrMqeaH0PBKAY 4vnbosRQgFg/p3atVdgdcpg=",
-  "captured_at": "2026-12-09 20:16:03",
+  "tstamp": "1796819507284",
+  "cecelia": "2_c51177c9474d5fd7aa87d494e46597731a8388ee192f28962e8268e388ae94f03ea6",
+  "borgus": "02e315a9a49882d85e1399e6b3075077",
+  "ibex": "kQOaZ3azyf72dnkT9bkQcTRmYg5c2mnsvYMC2AOFx9YzTZAu9kKii73QUZ6qK9kAunE92b3cGJnRkleMNPEEq9Z-fW2pyXxgarXXa0d6M7j0Ghsd_UqpfquQ7bCWZAEx6O8WJ3zvjvWL_dCMX7UMg8PfYtBgyNnUhRzu2c6t_jHHEuf3H5zfykozNZ12VOoBCmcQZTGPHZ4A8f7rBv2DG4m_wU660Vk4GBOtKXzE_tJDrTF3_OEVBlyTrzR-0WA1miof-L53ult1GaF7WLoRpFwOfW_KVDGJRyQNlMlkMrxBCe22hJr4wPCU3RQOqZLjTzUaLxFDIwSW35B1nMnXfNqGQaKUJ-DZUN-t7s2CkALdyAEIh24U8GXTTyAG5NCTpu21qGrg6VfcJMysM23Umr9I29md-r5Lm_9swhiKbFjsUEHFMrlyNkHt6H0Ey8oINGZjMTExNmFkOWFmYTAxNWRiNTY1OTBkMWE3NDg0MDI=",
+  "QDSign": "R7TCs6Tou2X3eNMuQdpnun7Fpfdio5fXPl3SMBezjLFJyXDzGeHfo0VgM2u2 CDjzoiT4o/PTwu+ktj3hyXFhU8pwhQNMW9Go3LO1Y7ht6tOJ3G3hC2i1F+Am Wilri8qytR5lEmFqFh8gESNNFw0NunIiAsQk4HuT51LsZki+sdVf3/hFSJi9 NHz4F0W0GFMbN1y2BhWrJx4=",
+  "captured_at": "2026-12-09 20:32:14",
   "source": "ksufrida + deeplink"
  },
- "published_at": "2026-12-09 20:16:03"
+ "published_at": "2026-12-09 20:32:14"
 }
