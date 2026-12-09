@@ -1,8 +1,8 @@
 source=captures/argus/latest.json
 url=https://druidv6.if.qidian.com/argus/api/v1/circle/getpostdetail?circleId=14857092804752032&postId=1230826305114472448&pg=1&pz=20&sort=0
 captured_at=2026-12-09T09:28:34+0800
-sign_age_at_capture=1871s
-time=2026-12-09T02:00:04Z
+sign_age_at_capture=2713s
+time=2026-12-09T02:14:08Z
 error=<HTTPError 402: 'Payment Required'>
 ---- body (first 2000) ----
 
