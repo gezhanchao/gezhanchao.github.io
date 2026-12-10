@@ -1,0 +1,24 @@
+{
+ "_comment": "起点完整请求快照（headers+cookie），供 qd_from_github.fetch 使用",
+ "request": {
+  "_comment": "微信自动收取 2026-12-10 19:44:46（App 7.9.480）",
+  "url": "https://druidv6.if.qidian.com/argus/api/v1/circle/getpostdetail?circleId=14857092804752032&postId=1230826305114472448&pg=1&pz=20&sort=0",
+  "circleId": "14857092804752032",
+  "postId": "1230826305114472448",
+  "headers": {
+   "tstamp": "1796903086914",
+   "cecelia": "2_7237feb2ec17f118b60437e093477bd3d6050820c097b8e72422f3100bcd2f263909",
+   "QDInfo": "MuHPJncgnEYJSOXlutrL3oyh90bzmWMvYrjftqasZdW9y/Y7TJ1db/0cvZP6ww0YyrxvmRT9L21MeJPgggItcUjVpVoVv703t5r3zRnwLrQteHcgs83k21KLrQVOPS7wvKfZmmd2Kun+T4wispzn9X3IiV2zBxyLudtpmHbfoDGlZMK7KBCnUcQrsIhBY9v6IDHNzYyYJrPDh79vGLu9SoVb/OqjRwwGiOeEkCt7aY/NfJZHxzOggu3vCtkTLjuuTAthO/qgrtBhSJU5sblJkACkMGz3o2vDV5JJvUrcz/S4uucKOGw5JA==",
+   "User-Agent": "Mozilla/mobile QDReaderAndroid/7.9.394/1526/1000027/Redmi",
+   "gorgon": "M1xc3kbINRk1FtgNxeNYZ0X1jL8mucREr_6omQiXCLHZnfwvEA370hpwn1Dz75U3cHafNrCxjR55i2cQJPgk8UgddKnsKZRjwoX0-S6_RHpNNcnkbQ0W5sE7rJXBtVu_NfhtJpPyrG4x_s7kr-m03M4LW66iZK3ioiNXejG2xh0Oq8Pl2I69hAtVLfL-5UnxyTGTR53PRwCLKUNpFSfSLDA5ZGRlODUyMzRmMDliYzk3OTA4MTY0OGM1OTJiM2M3",
+   "borgus": "edd6ed2e719ad77f6f962a83b57eb088",
+   "ibex": "Smqg4lKnrLI1LUJmi4lEm-l94303puEYiqzmHurJQp-eiN_F6TwS45_ZXj3v8TTYJJPU1T75uJv81MUGWxv2Vv1fS1mTdr0snJk4-A8hsJgiK3Wl4Ec2kpnMBTSs5z5pvrvXad6omcIzNkh7kFL1XaojTrw8z7uPf6NOfuYwqdBLFZD2a1mInl047fiBsxH8i1TpM0JtMnUSt7D5UoWbpxyCVEtKAqdTMnSIlfkvBzfJ3ZdAtMlk5cFlSSFLPG8Opbgaz2JAuhzZpiqg6-6LMXlub2dWJCFlkLzeOhoknxFSqEfI77qabutcdXJ3kAjE05Mc9t1Jp9ehe3qCnC21KomPV97ar0NNlzELD9F679k4udItmfZwGd8c0FXEx5FVRnu2_cwj8UsvjuBKfBD66MBoKLtF6AYcFIRtIuWaw21qawnNXmu9JGRkZDM4MDQzMzk4Y2YzNDhjZTQ5YWRiZTRlMDNjM2Uw",
+   "QDSign": "R7TCs6Tou2X3eNMuQdpnup6r6CE0Hdjcgvrk4G89jgdgNKSp5+McPG4lmLjf jZ09onk/UjEpP3OOkvdYg314JGbvYRyF6onr0YjvT+qrlyCmEZ5gqvQRxtWc whfd03AfHKI7i4oIWGVR220hLw9XoA0nUebDvGv0p1KXMvbs7HLNkmGYjB1y Z7Khc0LBYxwYzOeWvbzHLr0=Host: druidv6.if.qidian.comConnection: Keep-AliveAccept-Encoding: gzip",
+   "Connection": "Keep-Alive",
+   "Accept-Encoding": "gzip"
+  },
+  "cookie": "appId=12; areaId=30; lang=cn; mode=normal; bar=125; qidth=0d5700847359161b9bb083a110001811ab07; qid=0d5700847359161b9bb083a110001811ab07; ywkey=ywCy5zvU8Dxr; ywguid=800000244885; cmfuToken=N((FgFaO8__0gGL1POit4MzrOv2t0SgJNi5SZQIfyLxGQQrj4cbGaJugjFC4HUHb9DGoPF9ENIzP3Cixm0ElOE3hvaftWgwrsV9m49sa8dmF1XepTS4fVzv-pnuZsLsDINgMi4wBMJqJl_R1JSFNfLoOwUdrUGl5k4Cfw_LPnNoLuLwvOY4sXAEw4Me726uhPUddOxTGNLYiwlff8tLOHWAxg41jUIBRDObue4vLSfRpLkadFzDvRXkpA2; newstatisticUUID=1796902946_1389647223; _csrfToken=wUraHUjghW91bm8zLa6UzXrdRZhyuPkNJ7pD6hSN; QDInfo=MuHPJncgnEYJSOXlutrL3oyh90bzmWMvYrjftqasZdW9y/Y7TJ1db/0cvZP6ww0YyrxvmRT9L21MeJPgggItcUjVpVoVv703t5r3zRnwLrQteHcgs83k21KLrQVOPS7wvKfZmmd2KumGhWYF3So120TpNJOAQFLulD/J0ZViu3l0/mb7FEY3pa+kHMK/6a+CABl0fERwlKuWHsKhDkNExpia35unXBiDXqWIezdR8xqC5e7kjlh6R3Zea90lHiY1Ud/bLGyGh4IoU9K/nxuBJAT3hqIG8W+RcYGoxDgfQD87uS2cOSdjgw==",
+  "capturedAt": "2026-12-10 19:44:46"
+ },
+ "published_at": "2026-12-11 00:42:34"
+}
